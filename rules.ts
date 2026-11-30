@@ -40,7 +40,7 @@ export default {
   // start 前不收件、start ～ end 收件、end 之後截止並自動交換（seed 為截止前 main 上最後一個 commit 的 sha）
   // 時間要帶時區；EVENT_STATE 是其他值時這裡不影響任何事
   schedule: {
-    start: '2026-12-01T00:00:00+08:00',
+    start: '2026-11-30T00:00:00+08:00',
     end: '2026-12-24T23:59:59+08:00',
   },
 
